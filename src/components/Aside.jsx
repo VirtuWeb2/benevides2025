@@ -113,7 +113,7 @@ const Aside = ({ tvPosts, uniqueNews }) => {
         </div>
         
           <a
-          href="https://www.facebook.com/profile.php?id=100095424219339"
+          href="https://www.facebook.com/enoticiabenevides?locale=pt_BR"
           target="_blank"
           className="bg-blue-800 flex gap-[1rem] text-[1.6rem] font-semibold p-[1rem] rounded-md items-center text-white mt-[1rem] socBox facebook"
         >
@@ -131,7 +131,7 @@ const Aside = ({ tvPosts, uniqueNews }) => {
           Siga nossa página
         </a>
         <a
-          href="https://www.instagram.com/enoticiapara/"
+          href="https://www.instagram.com/en_benevides/"
           target="_blank"
           className="bg-gradient-to-tr from-pink-500 to-orange-500 flex gap-[1rem] text-[1.6rem] font-semibold p-[1rem] rounded-md items-center text-white mt-[1rem] socBox instagram"
         >
@@ -149,7 +149,7 @@ const Aside = ({ tvPosts, uniqueNews }) => {
           Siga nosso instagram
         </a>
           <a
-          href="https://www.facebook.com/profile.php?id=100095424219339&sk=groups"
+          href="https://www.facebook.com/groups/enoticiabenevides?locale=pt_BR"
           target="_blank"
           className="bg-blue-600 from-pink-500 to-orange-500 flex gap-[1rem] text-[1.3rem] font-semibold p-[1rem] rounded-md items-center text-white mt-[1rem] socBox facebook"
         >
